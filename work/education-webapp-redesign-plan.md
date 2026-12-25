@@ -10,12 +10,12 @@
 
 | 역할 | 런타임 확인 | 실제 지침 경로 | 읽은 시점 | 이번 실행 |
 |---|---|---|---|---|
-| 상위 오케스트레이션 | available | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md` | 2026-08-30 | 읽음 |
-| 초기·최종 UI 검수 | available | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` | 2026-08-30 | 읽음, `context.mjs` 실행 |
-| 기존 코드 구현 | available | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 | 읽음, 구현 호출 보류 |
-| 이미지 자산 | available | `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md` | 2026-08-30 | 읽음, 생성 호출 보류 |
-| 이미지 안전 규칙 | required reference | `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/asset-safety.md` | 2026-08-30 | 읽음 |
-| 디자인 시스템 | user-activated / read | `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 | 검색·검증·저장 완료 |
+| 상위 오케스트레이션 | available | `~/.codex/skills/education-webapp-redesign/SKILL.md` | 2026-08-30 | 읽음 |
+| 초기·최종 UI 검수 | available | `~/.codex/skills/impeccable/SKILL.md` | 2026-08-30 | 읽음, `context.mjs` 실행 |
+| 기존 코드 구현 | available | `~/.codex/skills/redesign-existing-projects/SKILL.md` | 2026-08-30 | 읽음, 구현 호출 보류 |
+| 이미지 자산 | available | `~/.codex/skills/imagegen/SKILL.md` | 2026-08-30 | 읽음, 생성 호출 보류 |
+| 이미지 안전 규칙 | required reference | `~/.codex/skills/education-webapp-redesign/references/asset-safety.md` | 2026-08-30 | 읽음 |
+| 디자인 시스템 | user-activated / read | `~/.agents/skills/ui-ux-pro-max/SKILL.md` | 2026-08-30 | 검색·검증·저장 완료 |
 
 초기 실행에서는 `$ui-ux-pro-max`와 같은 이름의 파일이 디스크에 존재하는 것만으로 런타임 등록을 추정하지 않고 구현을 중단했습니다. 이후 사용자가 해당 스킬을 명시적으로 활성화하고 전문을 제공했으므로, 이제 그 지침에 따라 디자인 검색과 구현을 진행합니다.
 
